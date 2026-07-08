@@ -1,0 +1,15 @@
+{
+  "name": "autonomous-browser-agent",
+  "version": "1.0.0",
+  "description": "An autonomous browser agent that navigates the web, extracts information, and completes tasks.",
+  "main": "agent.js",
+  "scripts": {
+    "start": "node agent.js",
+    "install-deps": "npm install puppeteer"
+  },
+  "dependencies": {
+    "puppeteer": "^22.15.0"
+  },
+  "author": "Rishab",
+  "license": "MIT"
+}
